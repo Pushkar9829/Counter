@@ -21,7 +21,7 @@
   --hairline: #c9cac9;
   --footer-link: #8a8b8a;
   --footer-muted: #bfc0bf;
-  --font-stack: "Segoe UI", "Open Sans", -apple-system, BlinkMacSystemFont,
+  --font-stack: "Open Sans", "Segoe UI", -apple-system, BlinkMacSystemFont,
     Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -82,7 +82,7 @@ a {
 }
 
 .header__partner-label {
-  font-size: 9px;
+  font-size: 7.5px;
   font-weight: 700;
   letter-spacing: 1.6px;
   text-transform: uppercase;
@@ -97,7 +97,7 @@ a {
 /* ===== Hero ===== */
 
 .hero {
-  padding: 27px 56px 42px;
+  padding: 27px 56px 38px;
   text-align: center;
   background: radial-gradient(
     120% 130% at 50% 0%,
@@ -113,7 +113,7 @@ a {
   border-radius: 999px;
   background: var(--badge-bg);
   color: #ffffff;
-  font-size: 10.5px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -122,7 +122,7 @@ a {
 .hero__title {
   margin-top: 15px;
   color: #ffffff;
-  font-size: 33px;
+  font-size: 31px;
   font-weight: 800;
   line-height: 40px;
   letter-spacing: -0.3px;
@@ -133,10 +133,9 @@ a {
 }
 
 .hero__text {
-  max-width: 425px;
   margin: 16px auto 0;
   color: var(--text-hero);
-  font-size: 15px;
+  font-size: 14px;
   line-height: 23.5px;
 }
 
@@ -162,16 +161,16 @@ a {
 
 .eyebrow {
   color: var(--ink-soft);
-  font-size: 10.5px;
+  font-size: 9px;
   font-weight: 700;
-  letter-spacing: 2.6px;
+  letter-spacing: 2.2px;
   text-transform: uppercase;
 }
 
 .section__title {
   margin-top: 9px;
   color: var(--ink);
-  font-size: 22.5px;
+  font-size: 21px;
   font-weight: 800;
   letter-spacing: -0.2px;
 }
@@ -188,9 +187,10 @@ a {
 }
 
 .section__lead {
+  max-width: 442px;
   margin-top: 15px;
   color: var(--text-gray);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 22.5px;
 }
 
@@ -221,21 +221,21 @@ a {
   border: 1px solid var(--hairline);
   border-radius: 7px;
   color: var(--ink-soft);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
   margin-top: 2px;
 }
 
 .failure__title {
   color: var(--ink);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
 }
 
 .failure__text {
   margin-top: 5px;
   color: var(--text-gray);
-  font-size: 12px;
+  font-size: 11.5px;
   line-height: 19px;
 }
 
@@ -250,7 +250,7 @@ a {
 
 .result-box p {
   color: #2c2c2b;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 22.5px;
 }
@@ -283,14 +283,14 @@ a {
 .card__title {
   margin-top: 13px;
   color: var(--ink);
-  font-size: 16px;
+  font-size: 15.5px;
   font-weight: 800;
 }
 
 .card__text {
   margin-top: 10px;
   color: var(--text-gray);
-  font-size: 12px;
+  font-size: 11.5px;
   line-height: 18.5px;
 }
 
@@ -311,14 +311,14 @@ a {
 
 .capability__title {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 700;
 }
 
 .capability__text {
   margin-top: 6px;
   color: var(--text-gray);
-  font-size: 12px;
+  font-size: 11.5px;
   line-height: 18.5px;
 }
 
@@ -334,7 +334,7 @@ a {
 
 .pipeline__title {
   color: #ffffff;
-  font-size: 16px;
+  font-size: 14.5px;
   font-weight: 700;
   letter-spacing: 1.6px;
   text-transform: uppercase;
@@ -349,13 +349,13 @@ a {
 }
 
 .pipeline__step {
-  width: 88px;
+  width: 92px;
 }
 
 .pipeline__num {
   display: block;
   color: #898a89;
-  font-size: 24px;
+  font-size: 25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -363,7 +363,7 @@ a {
 .pipeline__label {
   margin-top: 11px;
   color: #ffffff;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
   line-height: 19px;
 }
@@ -393,7 +393,7 @@ a {
 .cta__title {
   margin-top: 32px;
   color: var(--ink);
-  font-size: 22.5px;
+  font-size: 21px;
   font-weight: 800;
 }
 
@@ -401,7 +401,7 @@ a {
   max-width: 400px;
   margin: 13px auto 0;
   color: var(--text-gray);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 21.5px;
 }
 
@@ -437,7 +437,7 @@ a {
   align-items: center;
   gap: 7px;
   color: var(--footer-link);
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.6px;
   text-transform: uppercase;
@@ -451,11 +451,11 @@ a {
 .footer__copyright {
   margin-top: 15px;
   color: var(--footer-muted);
-  font-size: 10.5px;
+  font-size: 10px;
 }
 
 .footer__disclaimer {
   margin-top: 3px;
   color: var(--footer-muted);
-  font-size: 10.5px;
+  font-size: 10px;
 }
