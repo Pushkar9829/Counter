@@ -93,8 +93,7 @@ h2,
 h3,
 p,
 ul,
-ol,
-figure {
+ol {
   margin: 0;
   padding: 0;
 }
@@ -456,7 +455,7 @@ Data pipeline
 
 .pipeline__title {
   padding-bottom: 16px;
-  border-bottom: 1px solid #141414;
+  border-bottom: 1px solid #040404;
   font-size: 18px;
   line-height: 22px;
   font-weight: 900;
@@ -465,22 +464,23 @@ Data pipeline
   color: #ffffff;
 }
 
+/* Track widths follow the briefing: the first three steps sit on a 130px
+   rhythm and the last one is pushed out slightly further. */
 .pipeline__steps {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 130px 130px 143px auto;
   margin-top: 28px;
 }
 
 .pipeline__step {
   position: relative;
-  flex: 0 0 110px;
 }
 
 .pipeline__step:not(:last-child)::after {
   content: "\279E";
   position: absolute;
   top: 3px;
-  left: 90px;
+  right: 20px;
   font-size: 20px;
   line-height: 28px;
   color: #111111;
@@ -500,6 +500,7 @@ Data pipeline
   line-height: 22px;
   font-weight: 700;
   color: #ffffff;
+  white-space: nowrap;
 }
 
 /*
@@ -666,10 +667,6 @@ Narrow viewports
     line-height: 38px;
   }
 
-  .hero__title br {
-    display: none;
-  }
-
   .hero__lede {
     font-size: 16px;
     line-height: 25px;
@@ -690,7 +687,8 @@ Narrow viewports
 
   .pillar__title,
   .pillar__text,
-  .capability__text {
+  .capability__text,
+  .pipeline__label {
     white-space: normal;
   }
 
@@ -714,12 +712,8 @@ Narrow viewports
   }
 
   .pipeline__steps {
-    flex-wrap: wrap;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
-  }
-
-  .pipeline__step {
-    flex: 0 0 calc(50% - 12px);
   }
 
   .pipeline__step::after {
@@ -731,6 +725,8 @@ Narrow viewports
   }
 
   .button {
+    min-width: 0;
+    max-width: 100%;
     padding: 17px 32px;
   }
 }
