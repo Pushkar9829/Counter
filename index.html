@@ -3,24 +3,184 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Counter</title>
-
-    <!-- styles -->
+    <title>Endpoint Security Executive Briefing</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main>
-      <div class="container">
-        <h1>counter</h1>
-        <span id="value">0</span>
-        <div class="button-container">
-          <button class="btn decrease">decrease</button>
-          <button class="btn reset">reset</button>
-          <button class="btn increase">increase</button>
-        </div>
-      </div>
+    <main class="briefing-shell" aria-label="Endpoint Security Executive Briefing">
+      <article class="briefing-card">
+        <header class="topbar">
+          <img class="brand-logo brand-logo--acpl" src="assets/pdf-asset-3.png" alt="ACPL" />
+          <div class="partner-lockup" aria-label="In partnership with Palo Alto Networks">
+            <span>in partnership with</span>
+            <img class="brand-logo brand-logo--palo" src="assets/pdf-asset-4.png" alt="Palo Alto Networks" />
+          </div>
+        </header>
+
+        <section class="hero">
+          <p class="pill">Executive Briefing</p>
+          <h1>
+            Endpoint Security is
+            <span>Failing at Execution.</span>
+          </h1>
+          <strong>Cortex Fixes It.</strong>
+          <p>
+            Most organisations have endpoint protection deployed, but<br />
+            lack correlation, visibility, and response. Palo Alto Cortex brings<br />
+            AI-driven detection, unified telemetry, and automated response<br />
+            into a single operational platform.
+          </p>
+        </section>
+
+        <section class="section section--challenge">
+          <p class="eyebrow">The Challenge</p>
+          <h2>Why Modern Environments Expose Silos</h2>
+          <p class="lead">
+            Enterprise environments today are fragmented. Traditional endpoint
+            protection platforms operate in isolation, leading to critical operational
+            failures:
+          </p>
+
+          <div class="challenge-grid">
+            <article class="challenge-item">
+              <span class="number">01</span>
+              <div>
+                <h3>Disconnected alerts</h3>
+                <p>Across tools with zero contextual correlation.</p>
+              </div>
+            </article>
+            <article class="challenge-item">
+              <span class="number">02</span>
+              <div>
+                <h3>Behavioural blindspots</h3>
+                <p>Lack of visibility across users, devices, and workloads.</p>
+              </div>
+            </article>
+            <article class="challenge-item">
+              <span class="number">03</span>
+              <div>
+                <h3>Static reliance</h3>
+                <p>Over-reliance on legacy signatures and static rules.</p>
+              </div>
+            </article>
+            <article class="challenge-item">
+              <span class="number">04</span>
+              <div>
+                <h3>Analyst burnout</h3>
+                <p>Security teams are overwhelmed with alert fatigue.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="result-box">
+            <strong>The Result:</strong> Threats are detected too late, or not at all. High MTTD
+            and MTTR expose the business to unacceptable risk.
+          </div>
+        </section>
+
+        <section class="section section--platform">
+          <p class="eyebrow">The Platform</p>
+          <h2 class="inline-heading">
+            What is
+            <img src="assets/pdf-asset-2.png" alt="Cortex" />
+          </h2>
+          <p class="lead">
+            A unified security operations platform designed to detect, investigate,
+            and respond to threats across the enterprise using behavioural analytics
+            and machine learning.
+          </p>
+
+          <div class="platform-cards">
+            <article class="platform-card">
+              <span></span>
+              <h3>Cortex XDR</h3>
+              <p>Extended detection and response across endpoints, network, and cloud architecture.</p>
+            </article>
+            <article class="platform-card">
+              <span></span>
+              <h3>Cortex XSOAR</h3>
+              <p>Comprehensive security orchestration, automation, and rapid response capabilities.</p>
+            </article>
+            <article class="platform-card">
+              <span></span>
+              <h3>Data Lake</h3>
+              <p>A highly scalable, centralised telemetry ingestion and analytics engine.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--architecture">
+          <p class="eyebrow">Architecture</p>
+          <h2>Core Capabilities &amp; Workflow</h2>
+
+          <div class="workflow-grid">
+            <article>
+              <h3>Behavioural Threat Detection</h3>
+              <p>Moves beyond signatures using advanced ML to identify subtle anomalies.</p>
+            </article>
+            <article>
+              <h3>Cross-Domain Visibility</h3>
+              <p>Correlates rich telemetry across endpoints, network traffic, and cloud.</p>
+            </article>
+            <article>
+              <h3>Incident Correlation Engine</h3>
+              <p>Alerts are automatically stitched into a single, verifiable incident.</p>
+            </article>
+            <article>
+              <h3>Automated Response</h3>
+              <p>Playbooks instantly enable automated triage, containment, and remediation.</p>
+            </article>
+          </div>
+
+          <section class="pipeline" aria-label="The Data Pipeline">
+            <h3>The Data Pipeline</h3>
+            <div class="pipeline-steps">
+              <article>
+                <strong>01</strong>
+                <p>Agents collect telemetry</p>
+              </article>
+              <span aria-hidden="true">➞</span>
+              <article>
+                <strong>02</strong>
+                <p>Ingested to Data Lake</p>
+              </article>
+              <span aria-hidden="true">➞</span>
+              <article>
+                <strong>03</strong>
+                <p>XDR correlates incidents</p>
+              </article>
+              <span aria-hidden="true">➞</span>
+              <article>
+                <strong>04</strong>
+                <p>XSOAR triggers workflows</p>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="cta">
+          <div class="cta-logos" aria-label="ACPL and Palo Alto Networks">
+            <img src="assets/pdf-asset-3.png" alt="ACPL" />
+            <span></span>
+            <img src="assets/pdf-asset-4.png" alt="Palo Alto Networks" />
+          </div>
+          <h2>See How Cortex Performs For You</h2>
+          <p>
+            Book a focused technical session to assess your posture, map
+            detection gaps, and define a practical optimisation approach.
+          </p>
+          <a href="#" class="button">Book a Technical Session</a>
+        </section>
+
+        <footer class="footer">
+          <nav aria-label="Company links">
+            <a href="#">ACPL Website</a>
+            <a href="#">LinkedIn</a>
+          </nav>
+          <p>© 2026 ACPL Systems. All rights reserved.</p>
+          <small>This email contains educational information regarding enterprise security architecture.</small>
+        </footer>
+      </article>
     </main>
-    <!-- javascript -->
-    <script src="app.js"></script>
   </body>
 </html>
