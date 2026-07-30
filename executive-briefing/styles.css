@@ -1,0 +1,461 @@
+/* ==========================================================================
+   Executive Briefing — Endpoint Security is Failing at Execution. Cortex Fixes It.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap");
+
+:root {
+  --red-accent: #e2000f;
+  --maroon-dark: #2b0000;
+  --maroon-mid: #390101;
+  --maroon-light: #4a0404;
+  --badge-bg: #581b1b;
+  --ink: #000000;
+  --ink-soft: #0f0f0f;
+  --text-gray: #676867;
+  --text-hero: #cbcccb;
+  --ghost: #2b2b2a;
+  --surface-alt: #fbfcfb;
+  --surface-gray: #f4f5f4;
+  --border-gray: #a4a5a4;
+  --hairline: #c9cac9;
+  --footer-link: #8a8b8a;
+  --footer-muted: #bfc0bf;
+  --font-stack: "Segoe UI", "Open Sans", -apple-system, BlinkMacSystemFont,
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* ,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-stack);
+  background: #ffffff;
+  padding: 14px 0 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== Email container ===== */
+
+.email-wrapper {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  border-top: 5px solid var(--red-accent);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Header ===== */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 56px;
+  background: #ffffff;
+}
+
+.header__logo-acpl {
+  width: 98px;
+  height: auto;
+}
+
+.header__partner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.header__partner-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #959695;
+}
+
+.header__logo-paloalto {
+  width: 115px;
+  height: auto;
+}
+
+/* ===== Hero ===== */
+
+.hero {
+  padding: 27px 56px 42px;
+  text-align: center;
+  background: radial-gradient(
+    120% 130% at 50% 0%,
+    var(--maroon-light) 0%,
+    var(--maroon-mid) 55%,
+    var(--maroon-dark) 100%
+  );
+}
+
+.hero__badge {
+  display: inline-block;
+  padding: 6px 17px;
+  border-radius: 999px;
+  background: var(--badge-bg);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  margin-top: 15px;
+  color: #ffffff;
+  font-size: 33px;
+  font-weight: 800;
+  line-height: 40px;
+  letter-spacing: -0.3px;
+}
+
+.hero__title-ghost {
+  color: var(--ghost);
+}
+
+.hero__text {
+  max-width: 425px;
+  margin: 16px auto 0;
+  color: var(--text-hero);
+  font-size: 15px;
+  line-height: 23.5px;
+}
+
+/* ===== Generic section ===== */
+
+.section {
+  padding: 19px 56px 22px;
+  border-top: 1px solid var(--hairline);
+}
+
+.section--challenge {
+  border-top: none;
+  background: #ffffff;
+}
+
+.section--platform {
+  background: var(--surface-alt);
+}
+
+.section--architecture {
+  background: #ffffff;
+}
+
+.eyebrow {
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+}
+
+.section__title {
+  margin-top: 9px;
+  color: var(--ink);
+  font-size: 22.5px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+
+.section__title--inline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cortex-logo {
+  width: 117px;
+  height: auto;
+}
+
+.section__lead {
+  margin-top: 15px;
+  color: var(--text-gray);
+  font-size: 14px;
+  line-height: 22.5px;
+}
+
+/* ===== Failure grid (The Challenge) ===== */
+
+.failures {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 45px;
+  row-gap: 34px;
+}
+
+.failure {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.failure__num {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-gray);
+  border: 1px solid var(--hairline);
+  border-radius: 7px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.failure__title {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.failure__text {
+  margin-top: 5px;
+  color: var(--text-gray);
+  font-size: 12px;
+  line-height: 19px;
+}
+
+/* ===== Result box ===== */
+
+.result-box {
+  margin-top: 32px;
+  padding: 18px 27px;
+  background: var(--surface-gray);
+  border: 1px dashed var(--border-gray);
+}
+
+.result-box p {
+  color: #2c2c2b;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22.5px;
+}
+
+/* ===== Platform cards ===== */
+
+.cards {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border-gray);
+  border-radius: 8px;
+  padding: 26px 20px 24px 22px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card__dash {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--ink);
+}
+
+.card__title {
+  margin-top: 13px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.card__text {
+  margin-top: 10px;
+  color: var(--text-gray);
+  font-size: 12px;
+  line-height: 18.5px;
+}
+
+/* ===== Capabilities (Architecture) ===== */
+
+.capabilities {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 22px;
+  row-gap: 33px;
+}
+
+.capability {
+  border-left: 2.5px solid var(--ink-soft);
+  padding-left: 15px;
+}
+
+.capability__title {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.capability__text {
+  margin-top: 6px;
+  color: var(--text-gray);
+  font-size: 12px;
+  line-height: 18.5px;
+}
+
+/* ===== Data pipeline ===== */
+
+.pipeline {
+  margin-top: 36px;
+  margin-bottom: 14px;
+  background: #000000;
+  border-radius: 10px;
+  padding: 28px 26px 30px;
+}
+
+.pipeline__title {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.pipeline__steps {
+  margin-top: 24px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.pipeline__step {
+  width: 88px;
+}
+
+.pipeline__num {
+  display: block;
+  color: #898a89;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.pipeline__label {
+  margin-top: 11px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 19px;
+}
+
+.pipeline__arrow {
+  color: #5a5a5a;
+  font-size: 17px;
+  line-height: 30px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+/* ===== CTA ===== */
+
+.cta {
+  padding: 36px 56px 26px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.cta__logos {
+  width: 233px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.cta__title {
+  margin-top: 32px;
+  color: var(--ink);
+  font-size: 22.5px;
+  font-weight: 800;
+}
+
+.cta__text {
+  max-width: 400px;
+  margin: 13px auto 0;
+  color: var(--text-gray);
+  font-size: 14px;
+  line-height: 21.5px;
+}
+
+.cta__button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 15px 42px;
+  background: var(--ink-soft);
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ===== Footer ===== */
+
+.footer {
+  padding: 25px 56px 22px;
+  text-align: center;
+  background: var(--surface-gray);
+  border-top: 1px solid var(--hairline);
+}
+
+.footer__links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+}
+
+.footer__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--footer-link);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.footer__icon {
+  width: 13px;
+  height: 13px;
+}
+
+.footer__copyright {
+  margin-top: 15px;
+  color: var(--footer-muted);
+  font-size: 10.5px;
+}
+
+.footer__disclaimer {
+  margin-top: 3px;
+  color: var(--footer-muted);
+  font-size: 10.5px;
+}

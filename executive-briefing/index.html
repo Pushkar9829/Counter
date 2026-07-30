@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Executive Briefing — Endpoint Security is Failing at Execution. Cortex Fixes It.</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="email-wrapper">
+      <!-- ===== Header ===== -->
+      <header class="header">
+        <a class="header__brand" href="#">
+          <img src="assets/logo-acpl.png" alt="ACPL" class="header__logo-acpl" />
+        </a>
+        <div class="header__partner">
+          <span class="header__partner-label">In partnership with</span>
+          <img src="assets/logo-paloalto.png" alt="Palo Alto Networks" class="header__logo-paloalto" />
+        </div>
+      </header>
+
+      <!-- ===== Hero ===== -->
+      <section class="hero">
+        <span class="hero__badge">Executive Briefing</span>
+        <h1 class="hero__title">
+          Endpoint Security is<br />
+          Failing at Execution.<br />
+          <span class="hero__title-ghost">Cortex Fixes It.</span>
+        </h1>
+        <p class="hero__text">
+          Most organisations have endpoint protection deployed, but
+          lack correlation, visibility, and response. Palo Alto Cortex brings
+          AI- driven detection, unified telemetry, and automated response
+          into a single operational platform.
+        </p>
+      </section>
+
+      <!-- ===== The Challenge ===== -->
+      <section class="section section--challenge">
+        <p class="eyebrow">The Challenge</p>
+        <h2 class="section__title">Why Modern Environments Expose Silos</h2>
+        <p class="section__lead">
+          Enterprise environments today are fragmented. Traditional endpoint
+          protection platforms operate in isolation, leading to critical operational
+          failures:
+        </p>
+
+        <div class="failures">
+          <div class="failure">
+            <span class="failure__num">01</span>
+            <div class="failure__body">
+              <h3 class="failure__title">Disconnected alerts</h3>
+              <p class="failure__text">Across tools with zero contextual correlation.</p>
+            </div>
+          </div>
+          <div class="failure">
+            <span class="failure__num">02</span>
+            <div class="failure__body">
+              <h3 class="failure__title">Behavioural blindspots</h3>
+              <p class="failure__text">Lack of visibility across users, devices, and workloads.</p>
+            </div>
+          </div>
+          <div class="failure">
+            <span class="failure__num">03</span>
+            <div class="failure__body">
+              <h3 class="failure__title">Static reliance</h3>
+              <p class="failure__text">Over-reliance on legacy signatures and static rules.</p>
+            </div>
+          </div>
+          <div class="failure">
+            <span class="failure__num">04</span>
+            <div class="failure__body">
+              <h3 class="failure__title">Analyst burnout</h3>
+              <p class="failure__text">Security teams are overwhelmed with alert fatigue.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-box">
+          <p>
+            The Result: Threats are detected too late, or not at all. High MTTD
+            and MTTR expose the business to unacceptable risk.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== The Platform ===== -->
+      <section class="section section--platform">
+        <p class="eyebrow">The Platform</p>
+        <h2 class="section__title section__title--inline">
+          What is
+          <img src="assets/logo-cortex.png" alt="Cortex by Palo Alto Networks" class="cortex-logo" />
+        </h2>
+        <p class="section__lead">
+          A unified security operations platform designed to detect, investigate,
+          and respond to threats across the enterprise using behavioural analytics
+          and machine learning.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card__dash"></span>
+            <h3 class="card__title">Cortex XDR</h3>
+            <p class="card__text">
+              Extended detection and response across endpoints, network, and cloud
+              architecture.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card__dash"></span>
+            <h3 class="card__title">Cortex XSOAR</h3>
+            <p class="card__text">
+              Comprehensive security orchestration, automation, and rapid response
+              capabilities.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card__dash"></span>
+            <h3 class="card__title">Data Lake</h3>
+            <p class="card__text">
+              A highly scalable, centralised telemetry ingestion and analytics
+              engine.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Architecture ===== -->
+      <section class="section section--architecture">
+        <p class="eyebrow">Architecture</p>
+        <h2 class="section__title">Core Capabilities &amp; Workflow</h2>
+
+        <div class="capabilities">
+          <div class="capability">
+            <h3 class="capability__title">Behavioural Threat Detection</h3>
+            <p class="capability__text">Moves beyond signatures using advanced ML to identify subtle anomalies.</p>
+          </div>
+          <div class="capability">
+            <h3 class="capability__title">Cross-Domain Visibility</h3>
+            <p class="capability__text">Correlates rich telemetry across endpoints, network traffic, and cloud.</p>
+          </div>
+          <div class="capability">
+            <h3 class="capability__title">Incident Correlation Engine</h3>
+            <p class="capability__text">Alerts are automatically stitched into a single, verifiable incident.</p>
+          </div>
+          <div class="capability">
+            <h3 class="capability__title">Automated Response</h3>
+            <p class="capability__text">Playbooks instantly enable automated triage, containment, and remediation.</p>
+          </div>
+        </div>
+
+        <div class="pipeline">
+          <h3 class="pipeline__title">The Data Pipeline</h3>
+          <div class="pipeline__steps">
+            <div class="pipeline__step">
+              <span class="pipeline__num">01</span>
+              <p class="pipeline__label">Agents collect telemetry</p>
+            </div>
+            <span class="pipeline__arrow">&#10142;</span>
+            <div class="pipeline__step">
+              <span class="pipeline__num">02</span>
+              <p class="pipeline__label">Ingested to Data&nbsp;Lake</p>
+            </div>
+            <span class="pipeline__arrow">&#10142;</span>
+            <div class="pipeline__step">
+              <span class="pipeline__num">03</span>
+              <p class="pipeline__label">XDR correlates incidents</p>
+            </div>
+            <span class="pipeline__arrow">&#10142;</span>
+            <div class="pipeline__step">
+              <span class="pipeline__num">04</span>
+              <p class="pipeline__label">XSOAR triggers workflows</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="cta">
+        <img src="assets/logo-footer.png" alt="ACPL and Palo Alto Networks" class="cta__logos" />
+        <h2 class="cta__title">See How Cortex Performs For You</h2>
+        <p class="cta__text">
+          Book a focused technical session to assess your posture, map
+          detection gaps, and define a practical optimisation approach.
+        </p>
+        <a href="#" class="cta__button">Book a Technical Session</a>
+      </section>
+
+      <!-- ===== Footer ===== -->
+      <footer class="footer">
+        <div class="footer__links">
+          <a href="#" class="footer__link">
+            <svg class="footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            ACPL Website
+          </a>
+          <a href="#" class="footer__link">
+            <svg class="footer__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45z" />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+        <p class="footer__copyright">&copy; 2026 ACPL Systems. All rights reserved.</p>
+        <p class="footer__disclaimer">This email contains educational information regarding enterprise security architecture.</p>
+      </footer>
+    </div>
+  </body>
+</html>
