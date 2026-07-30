@@ -142,21 +142,24 @@ a {
 /* ===== Generic section ===== */
 
 .section {
-  padding: 19px 56px 22px;
+  padding: 19px 56px;
   border-top: 1px solid var(--hairline);
 }
 
 .section--challenge {
   border-top: none;
   background: #ffffff;
+  padding-bottom: 18px;
 }
 
 .section--platform {
   background: var(--surface-alt);
+  padding-bottom: 11px;
 }
 
 .section--architecture {
   background: #ffffff;
+  padding-bottom: 20px;
 }
 
 .eyebrow {
@@ -259,7 +262,6 @@ a {
 
 .cards {
   margin-top: 40px;
-  margin-bottom: 20px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 17px;
@@ -282,6 +284,7 @@ a {
 
 .card__title {
   margin-top: 13px;
+  white-space: nowrap;
   color: var(--ink);
   font-size: 15.5px;
   font-weight: 800;
@@ -289,6 +292,7 @@ a {
 
 .card__text {
   margin-top: 10px;
+  white-space: nowrap;
   color: var(--text-gray);
   font-size: 11.5px;
   line-height: 18.5px;
@@ -317,6 +321,7 @@ a {
 
 .capability__text {
   margin-top: 6px;
+  white-space: nowrap;
   color: var(--text-gray);
   font-size: 11.5px;
   line-height: 18.5px;
@@ -326,10 +331,9 @@ a {
 
 .pipeline {
   margin-top: 36px;
-  margin-bottom: 14px;
   background: #000000;
   border-radius: 10px;
-  padding: 28px 26px 30px;
+  padding: 30px 26px 40px;
 }
 
 .pipeline__title {
@@ -369,7 +373,7 @@ a {
 }
 
 .pipeline__arrow {
-  color: #5a5a5a;
+  color: #454545;
   font-size: 17px;
   line-height: 30px;
   margin: 0 auto;
@@ -379,7 +383,7 @@ a {
 /* ===== CTA ===== */
 
 .cta {
-  padding: 36px 56px 26px;
+  padding: 24px 56px 31px;
   text-align: center;
   background: #ffffff;
 }
@@ -391,7 +395,7 @@ a {
 }
 
 .cta__title {
-  margin-top: 32px;
+  margin-top: 26px;
   color: var(--ink);
   font-size: 21px;
   font-weight: 800;
@@ -407,8 +411,8 @@ a {
 
 .cta__button {
   display: inline-block;
-  margin-top: 22px;
-  padding: 15px 42px;
+  margin-top: 16px;
+  padding: 16px 36px;
   background: var(--ink-soft);
   border-radius: 5px;
   color: #ffffff;
@@ -419,7 +423,7 @@ a {
 /* ===== Footer ===== */
 
 .footer {
-  padding: 25px 56px 22px;
+  padding: 25px 56px 28px;
   text-align: center;
   background: var(--surface-gray);
   border-top: 1px solid var(--hairline);
