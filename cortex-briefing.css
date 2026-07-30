@@ -1,0 +1,736 @@
+/*
+===============
+Cortex Executive Briefing — ACPL Systems
+===============
+*/
+
+/*
+The briefing is set in Segoe UI. `local()` is used rather than naming the family
+directly in the stack because some Linux fontconfig setups silently alias unknown
+families to a much wider face, which reflows the copy. When Segoe UI is absent the
+face fails to load and the stack falls through to Figtree, whose metrics sit within
+about 1% of Segoe UI, so every line break holds.
+*/
+@font-face {
+  font-family: "Briefing Sans";
+  src: local("Segoe UI"), local("SegoeUI"), local("Selawik");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Briefing Sans";
+  src: local("Segoe UI Semibold"), local("SegoeUI-Semibold"), local("Selawik Semibold");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Briefing Sans";
+  src: local("Segoe UI Bold"), local("SegoeUI-Bold"), local("Selawik Bold");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Briefing Sans";
+  src: local("Segoe UI Black"), local("SegoeUI-Black");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --briefing-width: 650px;
+  --gutter: 45px;
+
+  --ink: #000000;
+  --ink-strong: #0f0f0f;
+  --ink-callout: #2c2c2c;
+  --ink-muted: #686868;
+  --ink-faint: #8b8b8b;
+  --ink-legal: #c0c0c0;
+
+  --rule: #cacaca;
+  --rule-strong: #a5a5a5;
+  --surface: #f5f5f5;
+  --surface-alt: #fcfcfc;
+
+  --accent: #e2000f;
+  --hero-from: #490303;
+  --hero-to: #2a0000;
+
+  --font-sans: "Briefing Sans", Figtree, system-ui, -apple-system, "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 16px 20px 24px;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/*
+===============
+Shell
+===============
+*/
+
+.briefing {
+  width: 100%;
+  max-width: var(--briefing-width);
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 2px 22px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.briefing__accent {
+  height: 6px;
+  background: var(--accent);
+}
+
+/*
+===============
+Masthead
+===============
+*/
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 17px var(--gutter) 18px;
+}
+
+.masthead__brand .logo--acpl {
+  width: 111.7px;
+  height: auto;
+}
+
+.logo--acpl .m {
+  fill: #020202;
+}
+
+.logo--acpl .w {
+  fill: #2b2b2b;
+}
+
+.masthead__partner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.masthead__partner-label {
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 600;
+  letter-spacing: 1.05px;
+  text-transform: uppercase;
+  color: #969696;
+  margin-bottom: 5px;
+}
+
+.masthead__partner .logo--palo {
+  width: 131.4px;
+  height: auto;
+}
+
+.logo--palo .m {
+  fill: #2d2d2d;
+}
+
+.logo--palo .w {
+  fill: #141414;
+}
+
+/*
+===============
+Hero
+===============
+*/
+
+.hero {
+  padding: 30px var(--gutter) 44px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--hero-from) 0%, var(--hero-to) 100%);
+}
+
+.hero__badge-row {
+  line-height: 0;
+}
+
+.hero__badge {
+  display: inline-block;
+  padding: 7px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 1.35px;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  margin-top: 15px;
+  font-size: 38px;
+  line-height: 46px;
+  font-weight: 900;
+  letter-spacing: -0.2px;
+  color: #ffffff;
+}
+
+.hero__title-muted {
+  color: #2b2b2b;
+}
+
+.hero__lede {
+  max-width: 500px;
+  margin: 19px auto 0;
+  font-size: 17px;
+  line-height: 27px;
+  color: #cccccc;
+}
+
+/*
+===============
+Sections
+===============
+*/
+
+.section {
+  padding: 23px var(--gutter) 18px;
+}
+
+.section--platform {
+  padding-bottom: 21px;
+  background: var(--surface-alt);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.section--challenge {
+  padding-bottom: 20px;
+}
+
+.section--architecture {
+  padding-bottom: 19px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: var(--ink-strong);
+}
+
+.section__title {
+  margin-top: 14px;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.section__intro {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--ink-muted);
+}
+
+/*
+===============
+The Challenge
+===============
+*/
+
+.failures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 36px;
+  margin-top: 40px;
+}
+
+.failure {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.failure__index {
+  flex: 0 0 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+
+.failure__title {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.failure__text {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--ink-muted);
+}
+
+.callout {
+  margin-top: 34px;
+  padding: 19px 32px;
+  border: 1px dashed var(--rule-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--ink-callout);
+}
+
+/*
+===============
+The Platform
+===============
+*/
+
+.cortex-logo {
+  display: inline-block;
+  width: 134px;
+  height: 26px;
+  margin-left: 8px;
+  vertical-align: -5px;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  margin-top: 37px;
+}
+
+.pillar {
+  padding: 30px 24px 21px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.pillar__rule {
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: var(--ink-strong);
+}
+
+.pillar__title {
+  margin-top: 16px;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 900;
+  letter-spacing: -0.2px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* The card measure is narrower than the longest line of copy, so the breaks are
+   set by hand and reflow is disabled to keep all three cards the same height. */
+.pillar__text {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/*
+===============
+Architecture
+===============
+*/
+
+.capabilities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 35px;
+  margin-top: 36px;
+}
+
+.capability {
+  border-left: 3px solid var(--ink-strong);
+  padding-left: 14px;
+}
+
+.capability__title {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  color: var(--ink);
+}
+
+.capability__text {
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/*
+===============
+Data pipeline
+===============
+*/
+
+.pipeline {
+  margin-top: 39px;
+  padding: 36px 30px 51px;
+  border-radius: 8px;
+  background: #000000;
+}
+
+.pipeline__title {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #141414;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.pipeline__steps {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.pipeline__step {
+  position: relative;
+  flex: 0 0 110px;
+}
+
+.pipeline__step:not(:last-child)::after {
+  content: "\279E";
+  position: absolute;
+  top: 3px;
+  left: 90px;
+  font-size: 20px;
+  line-height: 28px;
+  color: #111111;
+}
+
+.pipeline__index {
+  display: block;
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 900;
+  color: #8a8a8a;
+}
+
+.pipeline__label {
+  margin-top: 11px;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/*
+===============
+Call to action
+===============
+*/
+
+.cta {
+  padding: 32px var(--gutter) 34px;
+  text-align: center;
+}
+
+.cta__logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 62px;
+}
+
+.cta__logo--acpl .logo--acpl {
+  width: 94.4px;
+  height: auto;
+}
+
+.cta__logo--acpl .m {
+  fill: #919191;
+}
+
+.cta__logo--acpl .w {
+  fill: #cf2b42;
+}
+
+.cta__logo--palo .logo--palo {
+  width: 132.5px;
+  height: auto;
+}
+
+.cta__logo--palo .m {
+  fill: #f2593e;
+}
+
+.cta__slash {
+  width: 20px;
+  height: 58px;
+  flex: none;
+}
+
+.cta__title {
+  margin-top: 38px;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.cta__text {
+  max-width: 450px;
+  margin: 17px auto 0;
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--ink-muted);
+}
+
+.button {
+  display: inline-block;
+  min-width: 269px;
+  margin-top: 21px;
+  padding: 19px 42px;
+  border-radius: 6px;
+  background: var(--ink-strong);
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #2c2c2c;
+}
+
+/*
+===============
+Colophon
+===============
+*/
+
+.colophon {
+  padding: 32px var(--gutter) 28px;
+  border-top: 1px solid var(--rule);
+  background: var(--surface);
+  text-align: center;
+}
+
+.colophon__links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+
+.colophon__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.colophon__link svg {
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+.colophon__link:last-child svg {
+  width: 14px;
+  height: 14px;
+}
+
+.colophon__legal {
+  font-size: 12px;
+  line-height: 19px;
+  color: var(--ink-legal);
+}
+
+.colophon__links + .colophon__legal {
+  margin-top: 15px;
+}
+
+/*
+===============
+Narrow viewports
+===============
+*/
+
+@media (max-width: 700px) {
+  :root {
+    --gutter: 24px;
+  }
+
+  body {
+    padding: 0;
+  }
+
+  .briefing {
+    box-shadow: none;
+  }
+
+  .hero {
+    padding-bottom: 34px;
+  }
+
+  .hero__title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .hero__title br {
+    display: none;
+  }
+
+  .hero__lede {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  .section__title,
+  .cta__title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .failures,
+  .capabilities,
+  .pillars {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .pillar__title,
+  .pillar__text,
+  .capability__text {
+    white-space: normal;
+  }
+
+  .hero__lede br,
+  .section__intro br,
+  .failure__text br,
+  .callout br,
+  .pillar__text br,
+  .capability__text br,
+  .pipeline__label br,
+  .cta__text br {
+    display: none;
+  }
+
+  .callout {
+    padding: 18px 20px;
+  }
+
+  .pipeline {
+    padding: 28px 24px 32px;
+  }
+
+  .pipeline__steps {
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .pipeline__step {
+    flex: 0 0 calc(50% - 12px);
+  }
+
+  .pipeline__step::after {
+    display: none;
+  }
+
+  .cta__logos {
+    gap: 12px;
+  }
+
+  .button {
+    padding: 17px 32px;
+  }
+}
