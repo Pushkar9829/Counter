@@ -48,7 +48,6 @@ h3 {
 .briefing-page {
   width: 430px;
   max-width: 100vw;
-  min-height: 100vh;
   background: #ffffff;
   border-top: 4px solid #ff0b13;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.06);
@@ -121,7 +120,7 @@ h3 {
 }
 
 .section {
-  padding: 21px 32px 24px;
+  padding: 18px 32px 19px;
   border-bottom: 1px solid #e5e5e5;
 }
 
@@ -134,19 +133,19 @@ h3 {
 }
 
 .section-copy {
-  margin-top: 18px;
+  margin-top: 14px;
   color: var(--muted);
   font-size: 10px;
   font-weight: 500;
-  line-height: 1.75;
+  line-height: 1.62;
 }
 
 .challenge-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 23px;
-  row-gap: 22px;
-  margin-top: 22px;
+  row-gap: 17px;
+  margin-top: 19px;
 }
 
 .challenge-item {
@@ -187,8 +186,8 @@ h3 {
 }
 
 .result-box {
-  margin-top: 27px;
-  padding: 17px 24px;
+  margin-top: 19px;
+  padding: 13px 24px;
   border: 1px solid #d7d7d7;
   border-radius: 3px;
   background: #fafafa;
@@ -218,12 +217,12 @@ h3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
-  margin-top: 25px;
+  margin-top: 20px;
 }
 
 .platform-card {
-  min-height: 134px;
-  padding: 18px 18px 16px;
+  min-height: 112px;
+  padding: 14px 16px 13px;
   border: 1px solid #c9c9c9;
   border-radius: 3px;
   background: #ffffff;
@@ -233,21 +232,21 @@ h3 {
   display: block;
   width: 18px;
   height: 4px;
-  margin-bottom: 17px;
+  margin-bottom: 13px;
   border-radius: 999px;
   background: var(--accent-red);
 }
 
 .architecture {
-  padding-bottom: 23px;
+  padding-bottom: 19px;
 }
 
 .capability-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 26px;
-  row-gap: 25px;
-  margin-top: 27px;
+  row-gap: 18px;
+  margin-top: 21px;
 }
 
 .capability-grid article {
@@ -257,8 +256,8 @@ h3 {
 }
 
 .pipeline {
-  margin-top: 26px;
-  padding: 24px 21px 31px;
+  margin-top: 19px;
+  padding: 19px 20px 24px;
   border-radius: 4px;
   background: #000000;
   color: #ffffff;
@@ -276,7 +275,7 @@ h3 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 17px;
-  margin-top: 31px;
+  margin-top: 24px;
 }
 
 .pipeline-steps span {
@@ -288,7 +287,7 @@ h3 {
 }
 
 .pipeline-steps p {
-  margin-top: 13px;
+  margin-top: 10px;
   color: #ffffff;
   font-size: 7px;
   font-weight: 800;
@@ -296,7 +295,7 @@ h3 {
 }
 
 .cta {
-  padding: 38px 62px 37px;
+  padding: 28px 62px 26px;
   text-align: center;
 }
 
@@ -305,7 +304,7 @@ h3 {
   justify-content: center;
   align-items: center;
   gap: 14px;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
 }
 
 .partner-logos img:first-child {
@@ -324,7 +323,7 @@ h3 {
 }
 
 .cta p {
-  margin-top: 17px;
+  margin-top: 13px;
   color: #777777;
   font-size: 9px;
   font-weight: 500;
@@ -333,7 +332,7 @@ h3 {
 
 .button {
   display: inline-block;
-  margin-top: 24px;
+  margin-top: 18px;
   min-width: 170px;
   padding: 13px 22px;
   border-radius: 2px;
@@ -345,7 +344,7 @@ h3 {
 }
 
 .footer {
-  padding: 21px 36px 24px;
+  padding: 17px 36px 20px;
   background: var(--footer);
   color: #b9b9b9;
   text-align: center;
@@ -355,7 +354,7 @@ h3 {
   display: flex;
   justify-content: center;
   gap: 35px;
-  margin-bottom: 14px;
+  margin-bottom: 11px;
 }
 
 .footer a {
@@ -387,7 +386,7 @@ h3 {
 }
 
 .footer p + p {
-  margin-top: 12px;
+  margin-top: 9px;
 }
 
 @media (max-width: 430px) {
