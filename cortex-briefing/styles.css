@@ -1,0 +1,540 @@
+/*
+===============
+Executive Briefing — Endpoint Security is Failing at Execution. Cortex Fixes It.
+Recreated from the ACPL Systems / Palo Alto Cortex briefing document.
+===============
+*/
+
+:root {
+  --clr-red: #e3000f;
+  --clr-ink: #000000;
+  --clr-ink-soft: #0f0f0f;
+  --clr-body: #686868;
+  --clr-callout: #2c2c2c;
+  --clr-hero-top: #490303;
+  --clr-hero-bottom: #2a0000;
+  --clr-hero-copy: #cccccc;
+  --clr-line: #cacaca;
+  --clr-line-strong: #a5a5a5;
+  --clr-surface: #f5f5f5;
+  --clr-surface-alt: #fcfcfc;
+  --clr-footer-link: #8b8b8b;
+  --clr-footer-legal: #c0c0c0;
+  --clr-partner-label: #969696;
+
+  --ff: "Noto Sans Display", "Noto Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+
+  --email-width: 650px;
+  --gutter: 45px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #ffffff;
+  padding: 16px 20px 24px;
+  font-family: var(--ff);
+  color: var(--clr-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+}
+
+.email {
+  width: var(--email-width);
+  margin: 0 auto;
+  background: #ffffff;
+  border-top: 4.8px solid var(--clr-red);
+}
+
+/*
+===============
+Masthead
+===============
+*/
+
+.masthead {
+  height: 88px;
+  padding: 0 var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.masthead__logo {
+  width: 110px;
+  height: 48px;
+}
+
+.masthead__partner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.masthead__label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: var(--clr-partner-label);
+  line-height: 1;
+}
+
+.masthead__partner-logo {
+  width: 130px;
+  height: 24.3px;
+}
+
+/*
+===============
+Hero
+===============
+*/
+
+.hero {
+  background: linear-gradient(180deg, var(--clr-hero-top) 0%, var(--clr-hero-bottom) 100%);
+  padding: 30px var(--gutter) 46px;
+  text-align: center;
+}
+
+.pill {
+  display: inline-block;
+  padding: 8px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.095);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  line-height: 14px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.hero__title {
+  margin-top: 16px;
+  font-size: 38px;
+  line-height: 46px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #ffffff;
+}
+
+.hero__title-accent {
+  color: #2b2b2b;
+}
+
+.hero__copy {
+  margin-top: 16px;
+  white-space: nowrap;
+  font-size: 17px;
+  line-height: 27px;
+  color: var(--clr-hero-copy);
+}
+
+/*
+===============
+Sections
+===============
+*/
+
+.section {
+  padding: 23px var(--gutter) 17px;
+}
+
+.section--alt {
+  padding-bottom: 18px;
+  background: var(--clr-surface-alt);
+  border-top: 1.6px solid var(--clr-line);
+  border-bottom: 1.6px solid var(--clr-line);
+}
+
+.section--architecture {
+  padding-bottom: 20px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  line-height: 15px;
+  color: var(--clr-ink-soft);
+}
+
+.section__title {
+  margin-top: 14px;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  letter-spacing: -0.1px;
+  color: var(--clr-ink);
+}
+
+.section__title--logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.cortex-logo {
+  width: 133px;
+  height: 25px;
+}
+
+.lead {
+  margin-top: 19px;
+  white-space: nowrap;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  color: var(--clr-body);
+}
+
+/*
+===============
+Challenge — numbered points
+===============
+*/
+
+.points {
+  margin-top: 39px;
+  display: grid;
+  grid-template-columns: 296.9px 263.1px;
+  row-gap: 36px;
+}
+
+.point {
+  display: flex;
+  gap: 16px;
+}
+
+.point__num {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--clr-line);
+  border-radius: 4px;
+  background: var(--clr-surface);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--clr-ink-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.point__title {
+  font-size: 15px;
+  letter-spacing: -0.2px;
+  line-height: 19px;
+  font-weight: 700;
+  color: var(--clr-ink);
+}
+
+.point__text {
+  margin-top: 8px;
+  white-space: nowrap;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--clr-body);
+}
+
+.callout {
+  margin-top: 29px;
+  white-space: nowrap;
+  padding: 22px 32px;
+  border: 1px dashed var(--clr-line-strong);
+  border-radius: 4px;
+  background: var(--clr-surface);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--clr-callout);
+}
+
+/*
+===============
+Platform — product cards
+===============
+*/
+
+.cards {
+  margin-top: 38px;
+  display: flex;
+  gap: 16px;
+}
+
+.card {
+  width: 176px;
+  height: 212px;
+  padding: 30px 25px;
+  border: 1px solid var(--clr-line-strong);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.card__rule {
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: var(--clr-ink-soft);
+}
+
+.card__title {
+  margin-top: 15px;
+  white-space: nowrap;
+  font-size: 18px;
+  letter-spacing: 0.6px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--clr-ink);
+}
+
+.card__text {
+  margin-top: 12px;
+  white-space: nowrap;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--clr-body);
+}
+
+/*
+===============
+Architecture — capabilities
+===============
+*/
+
+.caps {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: 291.2px 268.9px;
+  row-gap: 33px;
+}
+
+.cap {
+  border-left: 2.4px solid var(--clr-ink-soft);
+  padding-left: 15px;
+}
+
+.cap__title {
+  font-size: 16px;
+  letter-spacing: 0.25px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--clr-ink);
+}
+
+.cap__text {
+  margin-top: 9px;
+  white-space: nowrap;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--clr-body);
+}
+
+/*
+===============
+Architecture — data pipeline
+===============
+*/
+
+.pipeline {
+  margin-top: 38px;
+  padding: 36px 30px 51px;
+  border-radius: 8px;
+  background: #000000;
+}
+
+.pipeline__title {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 22px;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #ffffff;
+  padding-bottom: 16px;
+  border-bottom: 1.6px solid #040404;
+}
+
+.pipeline__steps {
+  margin-top: 30px;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* step columns are sized to the original document's track positions */
+.step:nth-of-type(1) {
+  width: 90px;
+}
+.step:nth-of-type(2) {
+  width: 85px;
+}
+.step:nth-of-type(3) {
+  width: 100px;
+}
+.step:nth-of-type(4) {
+  width: 97px;
+}
+
+.step__num {
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 28px;
+  color: #8a8a8a;
+  transform: scaleX(1.18);
+  transform-origin: left center;
+}
+
+.step__label {
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.step__arrow {
+  flex: 0 0 auto;
+  width: 18.5px;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--clr-ink-soft);
+}
+
+.step__arrow:nth-of-type(1) {
+  margin-right: 21.5px;
+}
+.step__arrow:nth-of-type(2) {
+  margin-right: 26.6px;
+}
+.step__arrow:nth-of-type(3) {
+  margin-right: 24.5px;
+}
+
+/*
+===============
+Brand strip
+===============
+*/
+
+.brands {
+  padding: 31px 0 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brands__acpl {
+  width: 92px;
+  height: 40px;
+}
+
+.brands__paloalto {
+  width: 132.6px;
+  height: 27.8px;
+}
+
+.brands__slash {
+  display: block;
+  width: 1.4px;
+  height: 61.5px;
+  margin: 0 15.6px 0 24.7px;
+  background: #1a1a1a;
+  transform: rotate(19deg);
+}
+
+/*
+===============
+Call to action
+===============
+*/
+
+.cta {
+  padding: 0 var(--gutter) 34px;
+  text-align: center;
+}
+
+.cta__title {
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  letter-spacing: -0.1px;
+  color: var(--clr-ink);
+}
+
+.cta__copy {
+  margin-top: 18px;
+  white-space: nowrap;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: -0.1px;
+  color: var(--clr-body);
+}
+
+.cta__button {
+  margin-top: 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 269px;
+  height: 60px;
+  border-radius: 4px;
+  background: var(--clr-ink-soft);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/*
+===============
+Footer
+===============
+*/
+
+.footer {
+  padding: 30px var(--gutter);
+  border-top: 1.6px solid var(--clr-line);
+  background: var(--clr-surface);
+  text-align: center;
+}
+
+.footer__links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 49px;
+}
+
+.footer__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.45px;
+  text-transform: uppercase;
+  color: var(--clr-footer-link);
+  text-decoration: none;
+}
+
+.footer__legal {
+  margin-top: 15px;
+  font-size: 12px;
+  line-height: 19px;
+  color: var(--clr-footer-legal);
+}
